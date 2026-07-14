@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "411485921432",
+    "project_id": "usafe-db1d1",
+    "storage_bucket": "usafe-db1d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411485921432:android:47660da1d04a39698630ed",
+        "android_client_info": {
+          "package_name": "com.izzahiskandar.usafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAxllsS1qgQudYyrX2mCP3g-0CyI13mmU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
